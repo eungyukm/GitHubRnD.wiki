@@ -1,6 +1,6 @@
 목차
 ==========   
-01. git   
-02. github   
-03. md
+01. Git   
+02. Github   
+03. README.md
 
